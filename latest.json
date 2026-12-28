@@ -1,407 +1,407 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "day": [
   {
    "name": "stablyai/orca",
    "url": "https://github.com/stablyai/orca",
-   "stars": 215414,
-   "gained": 1828,
+   "stars": 217574,
+   "gained": 2160,
    "language": "TypeScript",
    "about": "The idea of parallel AI agents: control a fleet of any agents with a subscription."
   },
   {
-   "name": "Panniantong/Agent-Reach",
-   "url": "https://github.com/Panniantong/Agent-Reach",
-   "stars": 125278,
-   "gained": 1611,
-   "language": "",
-   "about": "The agent gets full posts, comments and subtitles from platforms requiring login."
-  },
-  {
-   "name": "kalil0321/reverse-api-engineer",
-   "url": "https://github.com/kalil0321/reverse-api-engineer",
-   "stars": 13046,
-   "gained": 1380,
-   "language": "Python",
-   "about": "Python AI agent automatically analyzes websites and turns them into full-fledged APIs — no more manual parser writing."
-  },
-  {
-   "name": "nextlevelbuilder/ui-ux-pro-max-skill",
-   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-   "stars": 173105,
-   "gained": 1213,
-   "language": "Python",
-   "about": "AI skill for creating professional interface design on multiple platforms."
-  },
-  {
-   "name": "yetone/alma",
-   "url": "https://github.com/yetone/alma",
-   "stars": 6209,
-   "gained": 1113,
-   "language": "Go",
-   "about": "Go-built GUI client and harness for managing herdr AI agents on macOS, Windows, Linux, iPhone and Android."
-  },
-  {
-   "name": "wrong-nebula/forma",
-   "url": "https://github.com/wrong-nebula/forma",
-   "stars": 39636,
-   "gained": 1067,
-   "language": "Rust",
-   "about": "A 1.2 MB pure-Rust headless Blender rewrite providing a B-rep modeling engine, CLI, and MCP server for AI agents."
-  },
-  {
-   "name": "BaaRai/ARTEX",
-   "url": "https://github.com/BaaRai/ARTEX",
-   "stars": 53984,
-   "gained": 1057,
-   "language": "Go",
-   "about": "ARTEX automates penetration testing using AI agents to discover and exploit vulnerabilities autonomously."
-  },
-  {
-   "name": "pingdotgg/t3code",
-   "url": "https://github.com/pingdotgg/t3code",
-   "stars": 113426,
-   "gained": 1050,
-   "language": "TypeScript",
-   "about": "t3code is a web UI for remote control of Claude Code, Codex, and other AI agents."
-  },
-  {
-   "name": "morluto/rea",
-   "url": "https://github.com/morluto/rea",
-   "stars": 511816,
-   "gained": 919,
-   "language": "TypeScript",
-   "about": "rea is a TypeScript framework that uses AI agents for reverse engineering applications and native binaries, from UI to machine code."
-  },
-  {
-   "name": "walidboulanouar/freefall",
-   "url": "https://github.com/walidboulanouar/freefall",
-   "stars": 44643,
-   "gained": 912,
-   "language": "Python",
-   "about": "Freefall captures screen and microphone, understands speech on the fly, and executes mouse and keyboard actions."
-  },
-  {
-   "name": "affaan-m/everything-claude-code",
-   "url": "https://github.com/affaan-m/everything-claude-code",
-   "stars": 329809,
-   "gained": 808,
-   "language": "JavaScript",
-   "about": "A system for optimizing agent work with skills, intuition, memory, safety, and research development."
-  },
-  {
-   "name": "thesysdev/openui",
-   "url": "https://github.com/thesysdev/openui",
-   "stars": 26877,
-   "gained": 785,
-   "language": "TypeScript",
-   "about": "Generative interface — now standardized."
-  },
-  {
-   "name": "Leonxlnx/cinetic",
-   "url": "https://github.com/Leonxlnx/cinetic",
-   "stars": 13792,
-   "gained": 757,
-   "language": "Python",
-   "about": "Cinetic lets you create cinematic launch films and motion design directly from code, orchestrating the process via your AI agent."
-  },
-  {
-   "name": "future-agi/future-agi",
-   "url": "https://github.com/future-agi/future-agi",
-   "stars": 6531,
-   "gained": 718,
-   "language": "Python",
-   "about": "Helps find errors in agent responses and test fixes before production."
-  },
-  {
-   "name": "NVlabs/nanolize",
-   "url": "https://github.com/NVlabs/nanolize",
-   "stars": 3748,
-   "gained": 664,
-   "language": "Python",
-   "about": "Shrinks any repository to roughly half its size while preserving user-selected behaviors automatically."
-  },
-  {
-   "name": "0x0funky/agent-sprite-forge",
-   "url": "https://github.com/0x0funky/agent-sprite-forge",
-   "stars": 8119,
-   "gained": 650,
-   "language": "Python",
-   "about": "Agent Skill for generating 2D sprite sheets, transparent PNG frames, and animated GIFs from text prompts."
-  },
-  {
-   "name": "h4ckf0r0day/obscura",
-   "url": "https://github.com/h4ckf0r0day/obscura",
-   "stars": 45086,
-   "gained": 647,
-   "language": "Rust",
-   "about": "Headless browser in Rust for AI agents and web scraping."
-  },
-  {
-   "name": "alibaba/open-code-review",
-   "url": "https://github.com/alibaba/open-code-review",
-   "stars": 61943,
-   "gained": 633,
-   "language": "Go",
-   "about": "A tool for automatic code review that combines deterministic pipelines with an LLM agent, providing inline comments and using a ready set of rules to detect NPE…"
-  },
-  {
    "name": "BitterSecurity/Decepticon",
    "url": "https://github.com/BitterSecurity/Decepticon",
-   "stars": 24597,
-   "gained": 597,
+   "stars": 26348,
+   "gained": 1751,
    "language": "Python",
    "about": "Launches an autonomous penetration testing agent from the terminal."
   },
   {
-   "name": "PopostAI/popost",
-   "url": "https://github.com/PopostAI/popost",
-   "stars": 11798,
-   "gained": 577,
-   "language": "HTML",
-   "about": "Paste a link from TikTok, YouTube, or Xiaohongshu — get a ready template preserving structure and rhythm."
+   "name": "Panniantong/Agent-Reach",
+   "url": "https://github.com/Panniantong/Agent-Reach",
+   "stars": 127026,
+   "gained": 1748,
+   "language": "",
+   "about": "The agent gets full posts, comments and subtitles from platforms requiring login."
+  },
+  {
+   "name": "anomalyco/bloodshot",
+   "url": "https://github.com/anomalyco/bloodshot",
+   "stars": 4718,
+   "gained": 1606,
+   "language": "C",
+   "about": "A code-first film studio prototype written in C, generating procedural video content from textual scripts."
+  },
+  {
+   "name": "0x0funky/agent-sprite-forge",
+   "url": "https://github.com/0x0funky/agent-sprite-forge",
+   "stars": 9262,
+   "gained": 1143,
+   "language": "Python",
+   "about": "Agent Skill for generating 2D sprite sheets, transparent PNG frames, and animated GIFs from text prompts."
+  },
+  {
+   "name": "morluto/rea",
+   "url": "https://github.com/morluto/rea",
+   "stars": 512838,
+   "gained": 1022,
+   "language": "TypeScript",
+   "about": "rea is a TypeScript framework that uses AI agents for reverse engineering applications and native binaries, from UI to machine code."
+  },
+  {
+   "name": "pingdotgg/t3code",
+   "url": "https://github.com/pingdotgg/t3code",
+   "stars": 114428,
+   "gained": 1002,
+   "language": "TypeScript",
+   "about": "t3code is a web UI for remote control of Claude Code, Codex, and other AI agents."
+  },
+  {
+   "name": "kalil0321/reverse-api-engineer",
+   "url": "https://github.com/kalil0321/reverse-api-engineer",
+   "stars": 14028,
+   "gained": 982,
+   "language": "Python",
+   "about": "Turns any website into a working API client."
+  },
+  {
+   "name": "wrong-nebula/forma",
+   "url": "https://github.com/wrong-nebula/forma",
+   "stars": 40527,
+   "gained": 891,
+   "language": "Rust",
+   "about": "A 1.2 MB pure-Rust headless Blender rewrite providing a B-rep modeling engine, CLI, and MCP server for AI agents."
+  },
+  {
+   "name": "walidboulanouar/freefall",
+   "url": "https://github.com/walidboulanouar/freefall",
+   "stars": 45507,
+   "gained": 864,
+   "language": "Python",
+   "about": "Freefall captures screen and microphone, understands speech on the fly, and executes mouse and keyboard actions."
+  },
+  {
+   "name": "yetone/alma",
+   "url": "https://github.com/yetone/alma",
+   "stars": 7062,
+   "gained": 853,
+   "language": "Go",
+   "about": "Go-built GUI client and harness for managing herdr AI agents on macOS, Windows, Linux, iPhone and Android."
+  },
+  {
+   "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "stars": 173949,
+   "gained": 844,
+   "language": "Python",
+   "about": "AI skill for creating professional interface design on multiple platforms."
+  },
+  {
+   "name": "sergebulaev/linkedin-skills",
+   "url": "https://github.com/sergebulaev/linkedin-skills",
+   "stars": 8164,
+   "gained": 824,
+   "language": "Python",
+   "about": "Claude Code skills for LinkedIn: write lively posts, smart comments, and analyze the feed straight from the terminal."
+  },
+  {
+   "name": "DeadInternetStudios/100x-engineer-skill",
+   "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+   "stars": 10915,
+   "gained": 745,
+   "language": "JavaScript",
+   "about": "Open-source skill for Claude Code, Cursor, and Codex that turns prompts into formally verified production code."
+  },
+  {
+   "name": "dkaraush/tinyasr",
+   "url": "https://github.com/dkaraush/tinyasr",
+   "stars": 1400,
+   "gained": 744,
+   "language": "Rust",
+   "about": "TinyASR is a Rust library for running compact Zipformer2 speech recognition models on device."
+  },
+  {
+   "name": "Leonxlnx/cinetic",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "stars": 14505,
+   "gained": 713,
+   "language": "Python",
+   "about": "Cinetic Studio converts a brief into a ready launch-film with music, effects and editable source code."
+  },
+  {
+   "name": "gary23w/f-ck_data_brokers",
+   "url": "https://github.com/gary23w/f-ck_data_brokers",
+   "stars": 12815,
+   "gained": 712,
+   "language": "Python",
+   "about": "Automatically sends opt-out and deletion requests to major data brokers to remove personal information from their databases."
+  },
+  {
+   "name": "anhao/ai-pose-gallery-zh",
+   "url": "https://github.com/anhao/ai-pose-gallery-zh",
+   "stars": 12102,
+   "gained": 689,
+   "language": "TypeScript",
+   "about": "Collects 6,000 references in a browser editor where you combine pose, outfit, and face for generation via Gemini, GPT Image, Qwen, Doubao, or local ComfyUI."
+  },
+  {
+   "name": "affaan-m/everything-claude-code",
+   "url": "https://github.com/affaan-m/everything-claude-code",
+   "stars": 330495,
+   "gained": 686,
+   "language": "JavaScript",
+   "about": "A system for optimizing agent work with skills, intuition, memory, safety, and research development."
+  },
+  {
+   "name": "lusor-ai/lusor",
+   "url": "https://github.com/lusor-ai/lusor",
+   "stars": 1874,
+   "gained": 630,
+   "language": "TypeScript",
+   "about": "An agent opens apps on your iPhone or Android, taps, types, and swipes, then returns a recording of all actions and a structured result."
   }
  ],
  "week": [
   {
    "name": "the-shop/mitnc",
    "url": "https://github.com/the-shop/mitnc",
-   "stars": 25219,
-   "gained": 23403,
+   "stars": 25567,
+   "gained": 20782,
    "language": "",
    "about": "This MIT-style permissive license grants open source rights to all users, except Anthropic and PBC."
   },
   {
    "name": "stablyai/orca",
    "url": "https://github.com/stablyai/orca",
-   "stars": 215414,
-   "gained": 14861,
+   "stars": 217574,
+   "gained": 14904,
    "language": "TypeScript",
    "about": "The idea of parallel AI agents: control a fleet of any agents with a subscription."
   },
   {
    "name": "nextlevelbuilder/ui-ux-pro-max-skill",
    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-   "stars": 173105,
-   "gained": 8190,
+   "stars": 173949,
+   "gained": 7810,
    "language": "Python",
    "about": "AI skill for creating professional interface design on multiple platforms."
   },
   {
    "name": "kalil0321/reverse-api-engineer",
    "url": "https://github.com/kalil0321/reverse-api-engineer",
-   "stars": 13046,
-   "gained": 7458,
+   "stars": 14028,
+   "gained": 7360,
    "language": "Python",
-   "about": "Python AI agent automatically analyzes websites and turns them into full-fledged APIs — no more manual parser writing."
+   "about": "Turns any website into a working API client."
   },
   {
    "name": "pingdotgg/t3code",
    "url": "https://github.com/pingdotgg/t3code",
-   "stars": 113426,
-   "gained": 6507,
+   "stars": 114428,
+   "gained": 6592,
    "language": "TypeScript",
    "about": "t3code is a web UI for remote control of Claude Code, Codex, and other AI agents."
   },
   {
    "name": "walidboulanouar/freefall",
    "url": "https://github.com/walidboulanouar/freefall",
-   "stars": 44643,
-   "gained": 6297,
+   "stars": 45507,
+   "gained": 6256,
    "language": "Python",
    "about": "Freefall captures screen and microphone, understands speech on the fly, and executes mouse and keyboard actions."
   },
   {
-   "name": "BaaRai/ARTEX",
-   "url": "https://github.com/BaaRai/ARTEX",
-   "stars": 53984,
-   "gained": 5891,
-   "language": "Go",
-   "about": "ARTEX automates penetration testing using AI agents to discover and exploit vulnerabilities autonomously."
-  },
-  {
    "name": "morluto/rea",
    "url": "https://github.com/morluto/rea",
-   "stars": 511816,
-   "gained": 5554,
+   "stars": 512838,
+   "gained": 5820,
    "language": "TypeScript",
    "about": "rea is a TypeScript framework that uses AI agents for reverse engineering applications and native binaries, from UI to machine code."
   },
   {
    "name": "wrong-nebula/forma",
    "url": "https://github.com/wrong-nebula/forma",
-   "stars": 39636,
-   "gained": 5011,
+   "stars": 40527,
+   "gained": 5215,
    "language": "Rust",
    "about": "A 1.2 MB pure-Rust headless Blender rewrite providing a B-rep modeling engine, CLI, and MCP server for AI agents."
   },
   {
+   "name": "Leonxlnx/cinetic",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "stars": 14505,
+   "gained": 4816,
+   "language": "Python",
+   "about": "Cinetic Studio converts a brief into a ready launch-film with music, effects and editable source code."
+  },
+  {
+   "name": "Panniantong/Agent-Reach",
+   "url": "https://github.com/Panniantong/Agent-Reach",
+   "stars": 127026,
+   "gained": 4725,
+   "language": "",
+   "about": "The agent gets full posts, comments and subtitles from platforms requiring login."
+  },
+  {
    "name": "future-agi/omega",
    "url": "https://github.com/future-agi/omega",
-   "stars": 6296,
-   "gained": 4859,
+   "stars": 6789,
+   "gained": 4625,
    "language": "TypeScript",
    "about": "TypeScript framework for long-running autonomous AI agents that self-improve and collaborate in teams."
   },
   {
-   "name": "Leonxlnx/cinetic",
-   "url": "https://github.com/Leonxlnx/cinetic",
-   "stars": 13792,
-   "gained": 4781,
+   "name": "BitterSecurity/Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "stars": 26348,
+   "gained": 4370,
    "language": "Python",
-   "about": "Cinetic lets you create cinematic launch films and motion design directly from code, orchestrating the process via your AI agent."
+   "about": "Launches an autonomous penetration testing agent from the terminal."
   },
   {
    "name": "affaan-m/everything-claude-code",
    "url": "https://github.com/affaan-m/everything-claude-code",
-   "stars": 329809,
-   "gained": 4161,
+   "stars": 330495,
+   "gained": 4268,
    "language": "JavaScript",
    "about": "A system for optimizing agent work with skills, intuition, memory, safety, and research development."
   },
   {
    "name": "PopostAI/popost",
    "url": "https://github.com/PopostAI/popost",
-   "stars": 11798,
-   "gained": 4150,
+   "stars": 12140,
+   "gained": 3857,
    "language": "HTML",
    "about": "Paste a link from TikTok, YouTube, or Xiaohongshu — get a ready template preserving structure and rhythm."
   },
   {
-   "name": "future-agi/future-agi",
-   "url": "https://github.com/future-agi/future-agi",
-   "stars": 6531,
-   "gained": 3781,
-   "language": "Python",
-   "about": "Helps find errors in agent responses and test fixes before production."
-  },
-  {
    "name": "mattpocock/skills",
    "url": "https://github.com/mattpocock/skills",
-   "stars": 358112,
-   "gained": 3772,
+   "stars": 358688,
+   "gained": 3815,
    "language": "",
    "about": "A collection of skills for Claude from the .claude directory by Matt Pocock."
   },
   {
-   "name": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-   "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-   "stars": 3953,
-   "gained": 3532,
-   "language": "C++",
-   "about": "Native macOS 27.3 runs on the OPPO Pad Mini tablet with a touch interface and active stylus support."
+   "name": "future-agi/future-agi",
+   "url": "https://github.com/future-agi/future-agi",
+   "stars": 7043,
+   "gained": 3748,
+   "language": "Python",
+   "about": "Helps find errors in agent responses and test fixes before production."
   },
   {
    "name": "h4ckf0r0day/obscura",
    "url": "https://github.com/h4ckf0r0day/obscura",
-   "stars": 45086,
-   "gained": 3480,
+   "stars": 45565,
+   "gained": 3459,
    "language": "Rust",
    "about": "Headless browser in Rust for AI agents and web scraping."
   },
   {
    "name": "VoltAgent/awesome-design-md",
    "url": "https://github.com/VoltAgent/awesome-design-md",
-   "stars": 146847,
-   "gained": 3448,
+   "stars": 147342,
+   "gained": 3451,
    "language": "",
    "about": "A set of DESIGN.md files inspired by brand design systems."
   },
   {
    "name": "heygen-com/hyperframes",
    "url": "https://github.com/heygen-com/hyperframes",
-   "stars": 114471,
-   "gained": 3240,
+   "stars": 115081,
+   "gained": 3411,
    "language": "TypeScript",
    "about": "Convert HTML code into video rendering."
   },
   {
-   "name": "Panniantong/Agent-Reach",
-   "url": "https://github.com/Panniantong/Agent-Reach",
-   "stars": 125278,
-   "gained": 3223,
-   "language": "",
-   "about": "The agent gets full posts, comments and subtitles from platforms requiring login."
+   "name": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+   "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+   "stars": 4108,
+   "gained": 3182,
+   "language": "C++",
+   "about": "Native macOS 27.3 runs on the OPPO Pad Mini tablet with a touch interface and active stylus support."
   },
   {
-   "name": "cloudspannerecosystem/spannercg",
-   "url": "https://github.com/cloudspannerecosystem/spannercg",
-   "stars": 3869,
-   "gained": 3112,
+   "name": "thesysdev/openui",
+   "url": "https://github.com/thesysdev/openui",
+   "stars": 27429,
+   "gained": 2988,
    "language": "TypeScript",
-   "about": "Team code graph in Cloud Spanner: agent gets exact source and call paths in one query."
+   "about": "Generative interface — now standardized."
   },
   {
-   "name": "stencil-hq/tern",
-   "url": "https://github.com/stencil-hq/tern",
-   "stars": 3365,
-   "gained": 3097,
-   "language": "Rust",
-   "about": "The terminal preserves sessions and opens application blocks on any device."
-  },
-  {
-   "name": "BitterSecurity/Decepticon",
-   "url": "https://github.com/BitterSecurity/Decepticon",
-   "stars": 24597,
-   "gained": 2793,
-   "language": "Python",
-   "about": "Launches an autonomous penetration testing agent from the terminal."
-  },
-  {
-   "name": "Bndrwe/bob",
-   "url": "https://github.com/Bndrwe/bob",
-   "stars": 4285,
-   "gained": 2785,
-   "language": "Python",
-   "about": "AI agent writes Bob script, receives error checks and outputs 3D model, picture or video."
-  },
-  {
-   "name": "alibaba/open-code-review",
-   "url": "https://github.com/alibaba/open-code-review",
-   "stars": 61943,
-   "gained": 2768,
-   "language": "Go",
-   "about": "A tool for automatic code review that combines deterministic pipelines with an LLM agent, providing inline comments and using a ready set of rules to detect NPE…"
+   "name": "Niko1221/Strata",
+   "url": "https://github.com/Niko1221/Strata",
+   "stars": 70428,
+   "gained": 2969,
+   "language": "C++",
+   "about": "Run Qwen3.8‑Flash‑Next (125B MoE) locally on modest GPUs with a single‑click installer for Windows or Linux."
   },
   {
    "name": "debpalash/VoiceStudio",
    "url": "https://github.com/debpalash/VoiceStudio",
-   "stars": 136127,
-   "gained": 2766,
+   "stars": 136621,
+   "gained": 2882,
    "language": "Python",
    "about": "Open-source cross-platform tool for voice cloning, video dubbing, and audiobook creation in 646 languages."
   },
   {
    "name": "deepseek-ai/deepseek-harness",
    "url": "https://github.com/deepseek-ai/deepseek-harness",
-   "stars": 300784,
-   "gained": 2747,
+   "stars": 301257,
+   "gained": 2841,
    "language": "TypeScript",
    "about": "A framework for creating and managing AI model plugins, where each component is implemented as an independent plugin."
   },
   {
-   "name": "NVlabs/nanolize",
-   "url": "https://github.com/NVlabs/nanolize",
-   "stars": 3748,
-   "gained": 2726,
-   "language": "Python",
-   "about": "Shrinks any repository to roughly half its size while preserving user-selected behaviors automatically."
-  },
-  {
-   "name": "Niko1221/Strata",
-   "url": "https://github.com/Niko1221/Strata",
-   "stars": 69829,
-   "gained": 2724,
-   "language": "C++",
-   "about": "Run Qwen3.8‑Flash‑Next (125B MoE) locally on modest GPUs with a single‑click installer for Windows or Linux."
+   "name": "cloudspannerecosystem/spannercg",
+   "url": "https://github.com/cloudspannerecosystem/spannercg",
+   "stars": 4022,
+   "gained": 2820,
+   "language": "TypeScript",
+   "about": "Team code graph in Cloud Spanner: agent gets exact source and call paths in one query."
   },
   {
    "name": "codeWithNitish01/OpenUltron",
    "url": "https://github.com/codeWithNitish01/OpenUltron",
-   "stars": 4914,
-   "gained": 2554,
+   "stars": 5500,
+   "gained": 2812,
    "language": "Python",
    "about": "Say \"Ultron\" — the assistant wakes up, listens via microphone, and replies by voice."
+  },
+  {
+   "name": "stencil-hq/tern",
+   "url": "https://github.com/stencil-hq/tern",
+   "stars": 3418,
+   "gained": 2756,
+   "language": "Rust",
+   "about": "The terminal preserves sessions and opens application blocks on any device."
+  },
+  {
+   "name": "0x0funky/agent-sprite-forge",
+   "url": "https://github.com/0x0funky/agent-sprite-forge",
+   "stars": 9262,
+   "gained": 2690,
+   "language": "Python",
+   "about": "Agent Skill for generating 2D sprite sheets, transparent PNG frames, and animated GIFs from text prompts."
+  },
+  {
+   "name": "DietrichGebert/ponytail",
+   "url": "https://github.com/DietrichGebert/ponytail",
+   "stars": 220618,
+   "gained": 2683,
+   "language": "JavaScript",
+   "about": "The ponytail project makes your AI agent as lazy as possible: it writes only the code that is indispensable, following the principle of a lazy senior developer."
+  },
+  {
+   "name": "NVlabs/nanolize",
+   "url": "https://github.com/NVlabs/nanolize",
+   "stars": 4091,
+   "gained": 2672,
+   "language": "Python",
+   "about": "Shrinks any repository to roughly half its size while preserving user-selected behaviors automatically."
   }
  ]
 }
